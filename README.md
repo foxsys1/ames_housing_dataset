@@ -113,3 +113,8 @@ projects/ames_house_prices/
   `notebooks/`. `garage_vis.png` shows why dividing by car count matters.
 - 0.1135 mean RMSLE with 0.0071 std means the differences between the top four trees are
   close to the noise floor. CatBoost wins, but not by a margin I would defend hard.
+
+
+## Overview
+
+Clean, structured implementation and documentation.
